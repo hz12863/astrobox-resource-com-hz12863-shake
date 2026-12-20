@@ -1,0 +1,56 @@
+{
+  "item": {
+    "id": "com.hz12863.shake",
+    "restype": "quick_app",
+    "name": "摇一摇",
+    "description": "手环上的随机决策小工具。9 组签筒（吃什么 / 干什么 / 真心话 / 大冒险 / 今日运势 / 学什么 / 聊什么 / 摇骰子 / 出门吗）共 422 条结果，摇一摇手环或点屏幕即可抽签，落定带「哒 哒 嗡」震动反馈；「摇骰子」用骰子点阵显示 1~6 点；长按顶部标题可开关震动并记忆。适配手环 9 Pro / 10 / 10 NFC / 10 Pro / 11 / 11 NFC，完全离线，不联网也能用。交流群：1134094159",
+    "preview": [
+      "media/prew1.png",
+      "media/prew2.png",
+      "media/prew3.png",
+      "media/prew4.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "hz12863",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.4.0",
+      "file_name": "downloads/com.hz12863.shake.release.1.4.0.rpk",
+      "versionCode": 5
+    },
+    "xmb10nfc": {
+      "version": "1.4.0",
+      "file_name": "downloads/com.hz12863.shake.release.1.4.0.rpk",
+      "versionCode": 5
+    },
+    "xmb11": {
+      "version": "1.4.0",
+      "file_name": "downloads/com.hz12863.shake.release.1.4.0.rpk",
+      "versionCode": 5
+    },
+    "xmb11nfc": {
+      "version": "1.4.0",
+      "file_name": "downloads/com.hz12863.shake.release.1.4.0.rpk",
+      "versionCode": 5
+    },
+    "xmb9p": {
+      "version": "1.5.0",
+      "file_name": "downloads/com.hz12863.shake.release.1.5.0.rpk",
+      "versionCode": 6
+    },
+    "xmb10p": {
+      "version": "1.5.0",
+      "file_name": "downloads/com.hz12863.shake.release.1.5.0.rpk",
+      "versionCode": 6
+    }
+  },
+  "ext": {}
+}

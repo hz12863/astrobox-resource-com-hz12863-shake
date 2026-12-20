@@ -1,1 +1,6 @@
-# shake resource
+# 摇一摇 AstroBox 资源仓库
+
+摇一摇（com.hz12863.shake）快应用发布仓库。
+
+- 手环 10 / 10 NFC / 11 / 11 NFC（212×520）：v1.4.0
+- 手环 9 Pro / 10 Pro（336×480）：v1.5.0
